@@ -29,6 +29,4 @@ The tests cover reference values and input checks. They are useful regression ch
 
 This assumes the encoder count and counts-per-revolution convention are already correct. It does not handle missed edges, quadrature decoding, debounce, filtering, wheel slip, or sensor calibration.
 
-## Development note
-
-AI assistance contributed to parts of the implementation, tests, and documentation. This is an experimental educational project; review the code and assumptions before relying on it. The repository license is in [LICENSE](LICENSE).
+## Development note This is an experimental educational project; review the code and assumptions before relying on it. The repository license is in [LICENSE](LICENSE).
