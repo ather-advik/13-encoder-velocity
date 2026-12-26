@@ -12,7 +12,7 @@ From the repository root in PowerShell:
 
 ```powershell
 $env:PYTHONPATH = "src"
-py -m encoder_velocity "{"delta_counts":20,"counts_per_rev":400,"dt_s":0.1}"
+py -m encoder_velocity '{"delta_counts":20,"counts_per_rev":400,"dt_s":0.1}'
 ```
 
 The example is a reference calculation, not a measurement. The public function can also be imported directly from the package shown in `src/`.
